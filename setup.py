@@ -19,9 +19,9 @@ setup(
     description="Extended MRZ Passport Reader From Image",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/SerdarHelli/MRZ_Passport_Reader_From_Image",
+    url="https://github.com/devnbugs/xmrzapp",
     project_urls={
-        "Bug Tracker": "https://github.com/SerdarHelli/MRZ_Passport_Reader_From_Image/issues",
+        "Bug Tracker": "https://github.com/devnbugs/xmrzapp/issues",
     },
     packages=find_packages(include=["xmrz_reader", "xmrz_reader.*"]),
     include_package_data=True,

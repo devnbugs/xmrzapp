@@ -17,7 +17,7 @@ This project is an implementation of a Machine-Readable Zone (MRZ) reader from i
 - Install the required Python packages from the `requirements.txt` file:
 
 ```bash
-git clone https://github.com/SerdarHelli/MRZ_Passport_Reader_From_Image.git
+git clone https://github.com/devnbugs/xmrzapp.git
 cd MRZ_Passport_Reader_From_Image
 pip install -e . -q
 ```
@@ -79,7 +79,7 @@ cv2.destroyAllWindows()
  ## Example Result 
  
  
-<img align="left" width="33%" src="https://github.com/SerdarHelli/MRZ_Passport_Reader_From_Image/blob/main/example.jpg">
+<img align="left" width="33%" src="https://github.com/devnbugs/xmrzapp/blob/main/example.jpg">
 
 <br/><br/>
 
